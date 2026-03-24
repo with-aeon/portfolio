@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url("main-nav.css");
+@import url("who-i-am.css");
+
+@font-face {
+    font-family: "nekoya";
+    src: url("../fonts/nekoya-regular.otf");
+}
+
+
+*, *::before, *::after {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+html, body {
+    height: 100%;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #051937;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+main {
+    flex: 1;
+    background-color: #0c2346;
+}
+@media (max-width: 768px) {
+    #hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        width: 100%;
+        padding: 1rem;
+    }
+    #hero__introduction {
+        width: 100%;
+        margin: 0;
+    }
+
+    #hero__paragraph {
+        max-width: 100%;
+    }
+    #hero__actions {
+        justify-content: center;
+        display: flex;
+        gap: 1rem;
+    }
+}

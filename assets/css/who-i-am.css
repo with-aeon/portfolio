@@ -1,0 +1,41 @@
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#hero__introduction {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 1;
+    margin: 5vw;
+    
+    & #hero__greet {
+        font-size: clamp(1.2rem, 2vw, 1.5rem);
+    }
+    & #hero__header {
+        font-size: clamp(1.9rem, 5vw, 3.5rem);
+    }
+    & #hero__title {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    }
+    & #hero__paragraph {
+        font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+        max-width: 500px;
+    }
+}
+#hero__introduction > * {
+    margin: .5vw 0;
+}
+#hero__image-container {
+    flex-shrink: 0;
+    width: clamp(220px, 30vw, 400px);
+    border: 5px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+}
+#hero__image {
+    height: auto;
+    width: 100%;
+    display: block;
+}
